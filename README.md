@@ -1,91 +1,50 @@
-<h1 align="center">👋 Hi, I'm Zubair Fayyaz</h1>
-<h3 align="center">Data Engineer | BI Engineer | Data Analyst</h3>
+# Hi, I'm Zubair Fayyaz
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/zubairfayyaz" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-zubairfayyaz-blue?style=flat&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="mailto:zubairbinfayyaz@gmail.com">
-    <img src="https://img.shields.io/badge/Email-zubairbinfayyaz@gmail.com-red?style=flat&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/zubairfayyaz" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-zubairfayyaz-black?style=flat&logo=github" alt="GitHub" />
-  </a>
-</p>
+**Senior Data Engineer in Jeddah, Saudi Arabia**
 
----
+Python | SQL | Airflow | Azure Data Factory | Synapse | Power BI
 
-🔍 **About Me**
+[LinkedIn](https://www.linkedin.com/in/zubairfayyaz/) | [Email](mailto:zubairbinfayyaz@gmail.com)
 
-🎯 I’m an innovative Data & Software Engineer with 3+ years of hands-on experience building robust data infrastructure, AI-powered automation tools, and business intelligence dashboards.
+## About
 
-🌐 Currently working at **CBA** as a **Data Pipeline | BI Engineer**  
-🔁 Previously worked at **Intellicode.tech** and **Nexthon**  
-☁️ Specialize in **Azure Data Factory**, **Apache Superset**, **Python ETL**, and **OpenAI integrations**  
-🛠 Built **AI-driven ERP systems**, **OCR invoice processing**, **voice-to-form automation**, and **code generators**
+I have 5+ years of experience building data pipelines, warehouses and reporting systems for fintech, ERP and marketing data. I currently work as a Senior Data Engineer at NAMA. I hold a transferable Iqama and am open to data engineering roles across Saudi Arabia and the GCC.
 
----
+## Tech stack
 
-🧰 **Tech Stack**
+| Area | Tools |
+| --- | --- |
+| Languages | Python, SQL, JavaScript |
+| Data engineering | ETL/ELT, Apache Airflow, Azure Data Factory, Azure Synapse Analytics, CDC, SCD, Kimball modeling |
+| Databases | MySQL, PostgreSQL, MariaDB, MongoDB |
+| BI | Power BI, Apache Superset, Metabase, JasperReports |
+| AI | LLMs, RAG, MCP, AI agents, OCR |
+| Backend | Flask, REST APIs, Git |
 
-- **Languages**: Python, Java, SQL  
-- **Databases**: MySQL, PostgreSQL, MongoDB  
-- **Data Tools**: Apache Airflow, Superset, Metabase, Power BI  
-- **Cloud & Infra**: Azure Data Factory, Synapse Analytics, Docker  
-- **AI & ML**: OCR (EasyOCR, Tesseract), OpenAI GPT, Whisper, Transformers  
-- **Other**: Flask, JasperReports, Git
+## What I've worked on
 
----
+These were built for employers and clients, so the code is private.
 
-🚀 **Highlighted Projects**
+- **Marketing data pipelines:** ad platform APIs such as Meta, turned into analytics-ready datasets, dashboards and reports.
+- **Fintech ETL:** Python and Airflow pipelines for Easypaisa, JazzCash and NADRA data, supporting GL and bank reconciliation and settlement reporting.
+- **ERP data warehouse:** a Kimball-modeled MySQL warehouse with CDC and SCD, and Superset dashboards on top.
+- **ZATCA e-invoicing:** Flask REST APIs for compliant e-invoices, plus document OCR.
+- **AI automation:** an ERP code generator built on GPT, voice-to-form with OpenAI Whisper, and HRMS and CRM tools with agentic chatbots.
 
-### 📊 ERP Reporting System
-- Built full Kimball-modeled data warehouse in MySQL.
-- Designed CDC/SCD pipelines and Superset dashboards.
-- Created curated reporting zones for business insights.
+## Experience
 
-### 🧾 Invoice OCR & Bounding Box Detection
-- Used OpenCV, EasyOCR, and Tesseract for extracting structured data from invoices.
-- Developed image preprocessing for enhanced OCR accuracy.
+| Role | Company | Period |
+| --- | --- | --- |
+| Senior Data Engineer | NAMA | Oct 2025 - Present |
+| Senior Data Engineer | CBA (Fintech) | Apr 2025 - Sep 2025 |
+| Lead Data Engineer | Intellicode | Sep 2024 - Apr 2025 |
+| Data Engineer | Intellicode | Sep 2022 - Sep 2024 |
+| Associate Data Engineer | Intellicode | Sep 2021 - Sep 2022 |
+| Web Developer | Nexthon | Apr 2020 - Jun 2021 |
 
-### 🗣️ Voice-to-Form Automation
-- Converted voice into structured ERP fields using OpenAI Whisper + regex.
-- Built AI workflows for entity recognition and field mapping.
+## Education and certifications
 
-### 🤖 ERP Code Generator (GPT-4)
-- Auto-generated backend APIs, database schemas, and UI forms using GPT-4 API.
-- Reduced development time from days to minutes.
-
-### 🏦 Loan Default Risk Prediction
-- Built ML pipelines for financial risk analysis.
-- Trained logistic regression and random forest models for credit scoring.
-
----
-
-📈 **Certifications**
-- ✅ DataCamp SQL Associate (2024)  
-- ✅ Google Foundations: Data, Data, Everywhere  
-- ✅ HackerRank: SQL (Advanced)  
-- ✅ 365DataScience: Advanced SQL for Data Engineering
-
----
-
-📬 **Let’s Connect**
-
-I love collaborating on data-driven tools, ETL pipelines, AI integrations, and making smart systems smarter.  
-Drop me a line at **zubairbinfayyaz@gmail.com** or check out my repos for hands-on project code.
-
- 
-
-
-## 📬 Get in Touch
-
-- **Email**:  zubairbinfayyaz@gmail.com  
-- **LinkedIn**:  https://www.linkedin.com/in/zubairfayyaz/  
-- **GitHub**:  https://github.com/zubairfayyaz 
-
-Feel free to reach out for collaborations, consultations, or just to connect!
-
----
-
-> "Transforming data into actionable insights to drive business success."
+- B.Sc. Software Engineering, GIFT University (2018 - 2021)
+- 365 Data Science: Advanced SQL for Data Engineering
+- HackerRank: SQL (Advanced)
+- Google Foundations: Data, Data, Everywhere
