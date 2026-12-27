@@ -23,8 +23,9 @@ I have 5+ years of experience building data pipelines, warehouses and reporting 
 
 ## What I've worked on
 
-These were built for employers and clients, so the code is private.
+Most of these were built for employers and clients, so the code is private.
 
+- **Inventory and accounting platform:** a cloud-based, multi-tenant system for trading businesses, with an AI agent, ZATCA Phase 2 e-invoicing, and desktop and mobile apps.
 - **Marketing data pipelines:** ad platform APIs such as Meta, turned into analytics-ready datasets, dashboards and reports.
 - **Fintech ETL:** Python and Airflow pipelines for Easypaisa, JazzCash and NADRA data, supporting GL and bank reconciliation and settlement reporting.
 - **ERP data warehouse:** a Kimball-modeled MySQL warehouse with CDC and SCD, and Superset dashboards on top.
