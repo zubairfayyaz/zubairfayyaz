@@ -4,7 +4,7 @@
 
 Python | SQL | Airflow | Azure Data Factory | Synapse | Power BI
 
-[LinkedIn](https://www.linkedin.com/in/zubairfayyaz/) | [Email](mailto:zubairbinfayyaz@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/zubairfayyaz/) | [Email](mailto:zubairbinfayyaz@gmail.com) | [WhatsApp: +966 55 960 6846](https://wa.me/966559606846)
 
 ## About
 
